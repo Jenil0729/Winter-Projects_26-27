@@ -13,6 +13,8 @@ A real experiment would give us dv as these contain the measurement noise which 
 
 **A3**
 Figure 1 shows that the selected moisture-like defect produces substantially larger voltage perturbations (maximum absolute change ≈ 0.0780 V) than the selected crack-like defect (≈ 0.0153 V). The moisture-like response has prominent negative peaks, whereas the crack-like response is much smaller and remains closer to zero. The selected defects also have different radii, so their response magnitudes depend on both defect type and defect size.
+<img width="989" height="590" alt="fig1" src="https://github.com/user-attachments/assets/83afa4eb-00dc-4de5-9e05-b4be6e6c9085" />
+
 
 ## Part B: What ERT can see
 
@@ -26,10 +28,16 @@ Far defects (dist > 0.7): Median peak change = 0.053167 V (51 frames).
 Ratio: (15.13), compared with approximately 20 times in the lecture. Our result is slightly lower but of the same order.
 Using the threshold, 16 damaged frames fall below it. Their distances from the centre range from 0.0604 to 0.4195, showing that low-signal defects are concentrated closer to the centre.
 
+<img width="690" height="440" alt="fig2" src="https://github.com/user-attachments/assets/6f3be550-05ef-4639-9b75-6efcd1d9109d" />
+
+
 ## Part C: Ridge where is the defect?
 
 **C1**
 Ridge regression using the noisy voltage readings achieved a minimum test RMS position error of 0.56549 at lambda approx 0.398. At the smallest lambda, the test error was 1.44525. The baseline error obtained by always predicting the centre was 0.56766. Since the best model only marginally outperforms the baseline (by approximately 0.38%), the noisy voltage readings provide very little improvement in predicting defect locations. As Figure 1 shows, crack-like and moisture-like defects at the same location can produce very different voltage changes because their conductivities differ significantly. Therefore, the voltage readings depend not only on the defect's position but also on its type and conductivity.
+
+<img width="613" height="436" alt="fig3" src="https://github.com/user-attachments/assets/80c75d20-240d-4be5-8e76-b5931d5c3394" />
+
 
 **C2**
 
@@ -40,6 +48,9 @@ Ridge regression using the noisy voltage readings achieved a minimum test RMS po
 | largest (100) | 0.54923 | 0.56653 |
 
 The minimum test error is 0.31817, achieved at lambda approx 0.002512. The very low training error at the smallest lambda, alongside its much higher test error, indicates overfitting. Increasing regularisation improves generalisation, while excessive regularisation at the largest lambda leads to underfitting.
+
+<img width="613" height="436" alt="fig4" src="https://github.com/user-attachments/assets/cbc9b421-2f2b-4378-97c3-45967f247d5a" />
+
 
 **C3**
 
