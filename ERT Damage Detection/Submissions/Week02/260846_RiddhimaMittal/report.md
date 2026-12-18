@@ -4,6 +4,8 @@ Riddhima Mittal
 
 260846
 
+## Part A: Make and look at your dataset
+
 **A2**
 As N=300 and we know that 0.2 of them are intact frames, there are 60 intact frames and 240 damaged frames. Out of the 240 damaged ones, 135 are crack-like and 105 are moisture-like frames.
 
@@ -11,3 +13,15 @@ A real experiment would give us dv as these contain the measurement noise which 
 
 **A3**
 Figure 1 shows that the selected moisture-like defect produces substantially larger voltage perturbations (maximum absolute change ≈ 0.0780 V) than the selected crack-like defect (≈ 0.0153 V). The moisture-like response has prominent negative peaks, whereas the crack-like response is much smaller and remains closer to zero. The selected defects also have different radii, so their response magnitudes depend on both defect type and defect size.
+
+## Part B: What ERT can see
+
+**B2**
+Figure 2 shows that ERT is more sensitive to defects farther from the centre.
+
+Near defects (dist < 0.3): Median peak change = 0.003515 V (31 frames).
+
+Far defects (dist > 0.7): Median peak change = 0.053167 V (51 frames).
+
+Ratio: (15.13), compared with approximately 20 times in the lecture. Our result is slightly lower but of the same order.
+Using the threshold, 16 damaged frames fall below it. Their distances from the centre range from 0.0604 to 0.4195, showing that low-signal defects are concentrated closer to the centre.
