@@ -40,3 +40,16 @@ Ridge regression using the noisy voltage readings achieved a minimum test RMS po
 | largest (100) | 0.54923 | 0.56653 |
 
 The minimum test error is 0.31817, achieved at lambda approx 0.002512. The very low training error at the smallest lambda, alongside its much higher test error, indicates overfitting. Increasing regularisation improves generalisation, while excessive regularisation at the largest lambda leads to underfitting.
+
+**C3**
+
+(a) Smallest lambda:
+At the smallest lambda, the training error is almost zero, while the test error is much higher (0.67010). There are 192 training frames but 208 unknowns per output. Since there are fewer training samples than unknowns, the model can fit the training data almost perfectly but fails to generalise well to unseen data. This is overfitting.
+
+(b) Largest lambda:
+
+At the largest lambda, the training and test errors approach 0.55 and 0.57, respectively. Strong regularisation shrinks the model coefficients towards zero, so predictions approach (0,0), equivalent to always guessing the centre. Therefore, both errors approach the baseline error of 0.56766.
+
+(c) Overfitting and underfitting:
+- Left side of the U-curve (small lambda): Overfitting due to weak regularisation and very low training error.
+- Right side of the U-curve (large lambda): Underfitting due to excessive regularisation, which prevents the model from learning meaningful patterns.
