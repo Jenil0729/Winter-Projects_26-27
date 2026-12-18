@@ -25,3 +25,10 @@ Far defects (dist > 0.7): Median peak change = 0.053167 V (51 frames).
 
 Ratio: (15.13), compared with approximately 20 times in the lecture. Our result is slightly lower but of the same order.
 Using the threshold, 16 damaged frames fall below it. Their distances from the centre range from 0.0604 to 0.4195, showing that low-signal defects are concentrated closer to the centre.
+
+## Part C:
+
+**C1**
+Ridge regression using the noisy voltage readings achieved a minimum test RMS position error of 0.56549 at lambda approx 0.398. At the smallest lambda, the test error was 1.44525. The baseline error obtained by always predicting the centre was 0.56766. Since the best model only marginally outperforms the baseline (by approximately 0.38%), the noisy voltage readings provide very little improvement in predicting defect locations. As Figure 1 shows, crack-like and moisture-like defects at the same location can produce very different voltage changes because their conductivities differ significantly. Therefore, the voltage readings depend not only on the defect's position but also on its type and conductivity.
+
+
