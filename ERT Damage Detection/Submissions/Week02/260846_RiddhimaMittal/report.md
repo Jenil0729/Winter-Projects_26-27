@@ -51,5 +51,22 @@ At the smallest lambda, the training error is almost zero, while the test error 
 At the largest lambda, the training and test errors approach 0.55 and 0.57, respectively. Strong regularisation shrinks the model coefficients towards zero, so predictions approach (0,0), equivalent to always guessing the centre. Therefore, both errors approach the baseline error of 0.56766.
 
 (c) Overfitting and underfitting:
-- Left side of the U-curve (small lambda): Overfitting due to weak regularisation and very low training error.
-- Right side of the U-curve (large lambda): Underfitting due to excessive regularisation, which prevents the model from learning meaningful patterns.
+Left side of the U-curve (small lambda): Overfitting due to weak regularisation and very low training error.
+Right side of the U-curve (large lambda): Underfitting due to excessive regularisation, which prevents the model from learning meaningful patterns.
+
+**C4**
+I initially predicted that defects near the edge would be located more accurately because ERT is generally more sensitive to boundary defects. However, the results show the opposite.
+|Test frames	|Mean position |error|
+|---|---:|---:|
+|Near centre |dist < 0.4	|0.16037|
+|Near edge |dist > 0.6	|0.35006|
+
+The model performs better for defects near the centre, with a lower mean position error.
+
+Comparing the average distances from the centre:
+|Group	|Predicted distance	|True distance|
+|---|---:|---:|
+|Near centre	|0.15454	|0.29605|
+|Near edge	|0.52163	|0.69053|
+
+The model consistently predicts defects closer to the centre than their actual positions. For edge defects, the mean predicted distance is 0.52163, compared to the true distance of 0.69053. This underestimation explains the larger error near the edge and contradicts my initial prediction. Therefore, despite stronger signals near the boundary, the model's localisation bias results in larger errors for edge defects, contrary to my prediction.
