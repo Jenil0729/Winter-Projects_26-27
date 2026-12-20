@@ -11,7 +11,7 @@ The dataset contains 300 frames, with 208 readings per frame.
 
 The dataset contains both crack-like and moisture-like defects.
 
-![Figure 1](figures/fig1.png)
+![Figure 1](figures/figures/fig1.png)
 ## Part B: What ERT Can See
 
 The peak voltage change generally increases with distance from the centre.
@@ -23,7 +23,7 @@ The peak voltage change generally increases with distance from the centre.
 
 This suggests that defects farther from the centre generally produce stronger signals.
 
-![Figure 2](figures/fig2.png)
+![Figure 2](figures/figures/fig2.png)
 
 ## Part C: Ridge Regression
 
@@ -42,9 +42,9 @@ Ridge regression was used to estimate defect locations from ERT measurements.
 - Training error at largest lambda: 0.5648892370783473
 - Test error at largest lambda: 0.5623226231921397
 
-![Figure 3](figures/fig3.png)
+![Figure 3](figures/figures/fig3.png)
 
-![Figure 4](figures/fig4.png)
+![Figure 4](figures/figures/fig4.png)
 
 ### C4: Prediction and Evaluation
 - Mean position error: 0.29334463983540654
