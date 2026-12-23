@@ -15,11 +15,13 @@ moisture-like: 113
 A real experiment gives us dv . We keep dv_clean to study the physics without noise.
 
 # A3.
-![alt text](image.png)
+<img width="1129" height="697" alt="fig1" src="https://github.com/user-attachments/assets/2d3b954d-5f0c-48b8-9ddf-9af8c831e987" />
+
 The two curves have opposite signs: the crack-like defect produces positive spikes, while the moisture-like defect produces negative dips.But,the curves are not exact mirror images: the two defects are at different locations.
 
 # B2
-![alt text](image-1.png)
+<img width="837" height="543" alt="fig2" src="https://github.com/user-attachments/assets/1234f1ad-e1f6-41f5-a959-1d1c699760a7" />
+
 The median near the centre (distance < 0.3, 38 frames) is 0.00413427734747529 and 0.054214466363191605 near the edge (distance > 0.7, 43 frames). The ratio is  13.113408174296568 which is smaller than the ~20× rule-of-thumb from lecture.
 
 number of damaged frames with peak < 3 * noise_std= 19
@@ -29,7 +31,8 @@ distance of damaged frames: [0.39247298 0.20298593 0.09666674 0.2104632  0.19512
  0.38392664]
  
 # C1
-![alt text](image-2.png)
+<img width="823" height="577" alt="fig3" src="https://github.com/user-attachments/assets/8d1001f7-f65b-43f2-b4e3-f8213b17c710" />
+
 Baseline (0, 0) test RMS error: 0.5472569070984933
 Test RMS error at smallest λ (1e-10): 1.4893554876709185
 Best test RMS error: 0.5640 at λ = 0.5372639224901915
@@ -37,7 +40,8 @@ Best test RMS error: 0.5640 at λ = 0.5372639224901915
 Figure 1 shows a sign reversal in the dominant peaks. Imagine switching a crack for a moisture defect at the same location. If the voltage changes reverse sign, a linear model must reverse the predicted coordinates too, even though the target coordinates have not moved.
 
 # C2
-![alt text](image-3.png)
+<img width="823" height="580" alt="fig4" src="https://github.com/user-attachments/assets/4e7aaff6-85a9-465a-ba60-eb27c23e53e4" />
+
 lambda: 1e-10 train: 1.4643724659595745e-06 test: 0.8062529832421547
 lambda: 0.015848931924611172 train: 0.26601034844758914 test: 0.25777230815398594
 lambda: 100.0 train: 0.5437558789452339 test: 0.5462211436461
